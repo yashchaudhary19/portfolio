@@ -3,52 +3,83 @@ import { useRef } from 'react';
 
 const skillCategories = [
   {
-    title: 'AI & Machine Learning',
+    title: 'Languages',
     skills: [
       { name: 'Python', level: 95 },
-      { name: 'TensorFlow', level: 90 },
-      { name: 'PyTorch', level: 88 },
-      { name: 'Scikit-learn', level: 92 },
-      { name: 'NLP/LLMs', level: 90 },
-      { name: 'Computer Vision', level: 85 },
+      { name: 'Java', level: 85 },
+      { name: 'SQL', level: 90 },
     ],
     color: 'from-blue-500 to-cyan-500',
   },
   {
-    title: 'Web Development',
+    title: 'Machine Learning',
     skills: [
-      { name: 'Next.js', level: 92 },
-      { name: 'React', level: 93 },
-      { name: 'TypeScript', level: 90 },
-      { name: 'Node.js', level: 88 },
-      { name: 'Tailwind CSS', level: 95 },
-      { name: 'FastAPI', level: 87 },
+      { name: 'Classification', level: 88 },
+      { name: 'Regression', level: 88 },
+      { name: 'Clustering', level: 85 },
+      { name: 'Neural Networks', level: 90 },
+      { name: 'Deep Learning', level: 90 },
     ],
     color: 'from-cyan-500 to-teal-500',
   },
   {
-    title: 'Data & Analytics',
+    title: 'AI & Generative AI',
     skills: [
-      { name: 'Pandas', level: 93 },
-      { name: 'NumPy', level: 92 },
-      { name: 'SQL', level: 90 },
-      { name: 'Data Visualization', level: 88 },
-      { name: 'Statistical Analysis', level: 87 },
-      { name: 'ETL Pipelines', level: 85 },
+      { name: 'NLP', level: 90 },
+      { name: 'Computer Vision', level: 88 },
+      { name: 'LLMs', level: 90 },
+      { name: 'Agentic AI', level: 85 },
+      { name: 'Generative AI', level: 90 },
     ],
     color: 'from-teal-500 to-emerald-500',
   },
   {
-    title: 'Tools & Technologies',
+    title: 'Frameworks & Libraries',
     skills: [
-      { name: 'Git/GitHub', level: 92 },
-      { name: 'Docker', level: 85 },
-      { name: 'AWS', level: 80 },
-      { name: 'MongoDB', level: 87 },
-      { name: 'PostgreSQL', level: 88 },
-      { name: 'RESTful APIs', level: 90 },
+      { name: 'NumPy', level: 92 },
+      { name: 'Pandas', level: 92 },
+      { name: 'Matplotlib', level: 88 },
+      { name: 'Seaborn', level: 87 },
+      { name: 'scikit-learn', level: 92 },
+      { name: 'TensorFlow', level: 90 },
+      { name: 'Keras', level: 88 },
+      { name: 'Hugging Face', level: 86 },
+      { name: 'Transformers', level: 88 },
+      { name: 'NLTK', level: 85 },
+      { name: 'LangChain', level: 86 },
+      { name: 'LangGraph', level: 85 },
+      { name: 'FastAPI', level: 88 },
     ],
     color: 'from-emerald-500 to-green-500',
+  },
+  {
+    title: 'Deployment & DevOps',
+    skills: [
+      { name: 'Docker', level: 85 },
+      { name: 'Kubernetes', level: 80 },
+      { name: 'CI/CD (GitHub Actions)', level: 82 },
+      { name: 'Model Deployment', level: 85 },
+      { name: 'Containerization', level: 84 },
+      { name: 'API Integration', level: 88 },
+      { name: 'Amazon Web Services (AWS)', level: 82 },
+    ],
+    color: 'from-green-500 to-lime-500',
+  },
+  {
+    title: 'Tools & Platforms',
+    skills: [
+      { name: 'Streamlit', level: 84 },
+      { name: 'Git', level: 90 },
+      { name: 'GitHub', level: 90 },
+      { name: 'Kaggle', level: 82 },
+      { name: 'Jupyter Notebook', level: 90 },
+      { name: 'Google Colab', level: 88 },
+      { name: 'OpenCV', level: 85 },
+      { name: 'OCR/NLP', level: 84 },
+      { name: 'Model Context Protocol (MCP)', level: 80 },
+      { name: 'Claude Code', level: 80 },
+    ],
+    color: 'from-lime-500 to-yellow-500',
   },
 ];
 
@@ -139,7 +170,7 @@ export default function Skills() {
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-              Skills & Expertise
+              Skills Summary
             </span>
           </h2>
           <div className="h-1 w-20 bg-gradient-to-r from-blue-400 to-cyan-400 mx-auto rounded-full" />
@@ -159,7 +190,7 @@ export default function Skills() {
           className="mt-12 text-center"
         >
           <p className="text-gray-400 text-lg">
-            Constantly learning and adapting to emerging technologies in AI and web development
+            Constantly learning and applying new techniques across AI, ML, and deployment
           </p>
         </motion.div>
       </div>

@@ -3,18 +3,12 @@ import { useEffect, useRef, useState, lazy, Suspense } from 'react';
 const ProfileSphere = lazy(() => import('./ProfileSphere'));
 
 const BIOS = [
-  'Specializing in <strong>LLMs, RAG Pipelines, and IoT Analytics</strong>. Merging predictive modeling with production-grade engineering.',
-  'Building <strong>AI systems</strong> that don\'t just predict — they <strong>explain, adapt, and scale</strong>. From sensor data to semantic search.',
-  'From <strong>hackathon breakthroughs to deployed models</strong>. Passionate about bridging the gap between research and real-world AI.',
-  'Led the development of <strong>FairAssess.ai</strong>, a transformer-based bias detection engine that successfully <strong>increased diverse applicant rates by 52%</strong>.',
-  'Recently wrapped my <strong>AI Engineer role at Ausweg</strong> (Jan 2026), where I engineered an LLM chatbot and <strong>boosted RAG pipeline accuracy by 72%</strong>.',
-  'Creator of <strong>Resume Matcher</strong>. Achieved <strong>90% screening automation</strong> using hybrid BM25 and FAISS vector scoring.',
-  'Data Analyst turned AI Engineer. Optimized <strong>MQTT IIoT pipelines by 38%</strong> and cut telemetry data lookup times by <strong>60%</strong>.',
-  'Global perspective gained through the <strong>INTI Malaysia Program</strong>, spending 4 months immersed in real-world, cross-border <strong>Data Science challenges</strong>.',
-  'Won the <strong>GCC x 6S Hackathon (₹25,000 prize)</strong> by building a robust multi-tenant orchestration platform. Further recognized in 3 of 7+ major competitive hackathons (incl. PSG ITech 2026).',
-  '<strong>Google Cloud Gen AI Certified</strong> machine learning developer. I bridge the gap between <strong>React/Next.js interfaces</strong> and deep Python LLM integration.',
-  'Served as <strong>Rotaract Community Service Director</strong>. I strongly believe technology and leadership should be together used to drive <strong>meaningful social impact</strong>.',
-  'My ML engineering journey started by designing <strong>RNN/LSTM models for stock prediction</strong> at Corizo, yielding a <strong>+24% accuracy boost</strong> and 33% faster training pipelines.',
+  'B.Tech (AI) student, focused on practical GenAI and ML delivery.',
+  'Hands-on with <strong>NLP, computer vision, LLMs, and agentic AI</strong> for real-world applications.',
+  'Built production-ready <strong>RAG pipelines</strong> and LLM workflows to deliver accurate, context-aware outputs.',
+  'Developed and documented <strong>scalable APIs</strong> for AI services with reliable data retrieval.',
+  'Applied <strong>classification, regression, clustering</strong>, and deep learning on real datasets for insights.',
+  'Experience across <strong>Python, Java, and SQL</strong> with a focus on deployable ML systems.',
 ];
 
 export default function Hero() {
@@ -82,17 +76,18 @@ export default function Hero() {
       {/* Profile picture - no glow, clean border */}
       <div className="relative flex items-center justify-center mb-6" style={{ zIndex: 2 }}>
           <img
-            src="/profile.png"
+            src="/profile.jpeg"
             onError={(e) => {
               (e.target as HTMLImageElement).src =
-                'https://ui-avatars.com/api/?name=Gunasree+R&background=0D8ABC&color=fff&size=256';
+                'https://ui-avatars.com/api/?name=Yash+Chaudhary&background=0D8ABC&color=fff&size=256';
             }}
-            alt="Gunasree R"
+            alt="Yash Chaudhary"
             className="relative rounded-full object-cover border-4"
             style={{
               width: 200,
               height: 200,
               borderColor: 'rgba(255,255,255,0.1)',
+              objectPosition: '50% 0%',
             }}
             fetchPriority="high"
           />
@@ -108,7 +103,7 @@ export default function Hero() {
           textShadow: '0 0 40px rgba(6,182,212,0.3)',
         }}
       >
-        GUNASREE R
+        YASH CHAUDHARY
       </h1>
 
       {/* Title */}
@@ -116,7 +111,7 @@ export default function Hero() {
         className="text-cyan-400 tracking-widest font-bold mb-8"
         style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: '0.9rem', letterSpacing: '0.3em' }}
       >
-        AI ENGINEER
+        AI/ML ENGINEER
       </h2>
 
       {/* Bio terminal box */}
@@ -184,10 +179,10 @@ export default function Hero() {
       {/* Stats */}
       <div className="grid grid-cols-4 gap-3 mb-10" style={{ maxWidth: 480, width: '90%' }}>
         {[
-          { value: '1+', label: 'YEARS EXP' },
-          { value: '75%', label: 'EFFICIENCY', color: '#22d3ee' },
-          { value: '8.1', label: 'CGPA', color: '#c084fc' },
-          { value: '5+', label: 'PROJECTS' },
+          { value: '2', label: 'EXPERIENCE' },
+          { value: '7.6', label: 'CGPA', color: '#22d3ee' },
+          { value: '4+', label: 'PROJECTS', color: '#c084fc' },
+          { value: '2026', label: 'GRAD YEAR' },
         ].map(({ value, label, color }) => (
           <div
             key={label}
@@ -224,12 +219,12 @@ export default function Hero() {
             letterSpacing: '0.05em',
           }}
         >
-          VIEW MY WORK
+          VIEW PROJECTS
         </a>
         <a
-          href="/GUNASREE_R_RESUME.pdf"
+          href="/yash_resume-1.pdf"
           target="_blank"
-          download="GUNASREE_R_RESUME.pdf"
+          download="YASH_CHAUDHARY_RESUME.pdf"
           className="inline-flex items-center justify-center px-6 py-2.5 rounded text-sm font-bold transition-all hover:bg-cyan-400"
           style={{
             background: '#06b6d4',

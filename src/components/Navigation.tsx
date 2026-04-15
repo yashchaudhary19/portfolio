@@ -4,8 +4,9 @@ const navItems = [
   { label: 'HOME', href: '#home' },
   { label: 'EXPERIENCE', href: '#experience' },
   { label: 'PROJECTS', href: '#projects' },
-  { label: 'AWARDS', href: '#awards' },
-  { label: 'STACK', href: '#skills' },
+  { label: 'EDUCATION', href: '#awards' },
+  { label: 'CERTIFICATIONS', href: '#certifications' },
+  { label: 'SKILLS', href: '#skills' },
   { label: 'CONTACT', href: '#contact' },
 ];
 
@@ -46,7 +47,7 @@ export default function Navigation() {
 
     const observer = new IntersectionObserver(observerCallback, observerOptions);
 
-    const sections = ['home', 'experience', 'projects', 'awards', 'skills', 'contact'];
+    const sections = ['home', 'experience', 'projects', 'awards', 'certifications', 'skills', 'contact'];
     sections.forEach((id) => {
       const element = document.getElementById(id);
       if (element) observer.observe(element);
@@ -81,7 +82,7 @@ export default function Navigation() {
             className="font-bold text-white tracking-widest"
             style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: '1rem' }}
           >
-            GUNASREE<span style={{ color: '#06b6d4' }}>.AI</span>
+            YASH<span style={{ color: '#06b6d4' }}>.AI</span>
           </div>
 
           {/* Desktop nav */}
@@ -123,7 +124,7 @@ export default function Navigation() {
               {isDark ? '☀' : '🌙'}
             </button>
             <a
-              href="/GUNASREE_R_RESUME.pdf"
+              href="/yash_resume-1.pdf"
               download
               className="inline-flex items-center justify-center px-4 py-2 text-xs font-bold rounded transition-all hover:bg-cyan-500 hover:text-black cursor-pointer"
               style={{
@@ -174,7 +175,7 @@ export default function Navigation() {
             );
           })}
           <a
-            href="/GUNASREE_R_RESUME.pdf"
+            href="/yash_resume-1.pdf"
             download
             className="w-full inline-flex items-center justify-center py-2 text-xs font-bold rounded hover:bg-cyan-500 hover:text-black transition-colors"
             style={{

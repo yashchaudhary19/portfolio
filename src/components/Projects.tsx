@@ -5,93 +5,68 @@ import ProjectImpactChart from './ProjectImpactChart';
 
 const projects = [
   {
-    title: 'TaskNerve',
-    tagline: 'Governance-First Task Orchestration for GCCs',
-    description: 'Intelligent orchestration platform for Global Capability Centers that solves the "Governance Paradox" — giving leadership deep oversight without imposing micromanagement on execution teams.',
+    title: 'Chat GPT Model for Language Translation',
+    tagline: 'Transformer-Based Neural Machine Translation',
+    description: 'Leveraged a Transformer encoder-decoder with self-attention and positional encoding to generate context-aware translations trained on multilingual datasets.',
     achievements: [
-      'Multi-tenant architecture with Row Level Security isolation',
-      'Role-based dashboards: Managers, Team Members, Leaders',
-      'AI intelligence engine with predictive SLA breach detection',
-      'Geospatial cluster health map with Leaflet integration',
-      'Context-aware AI chat powered by Groq/Llama 3.1',
+      'Encoder-decoder architecture with multi-head attention',
+      'Positional encoding for sequence order awareness',
+      'Context-aware translation outputs across languages',
     ],
-    tech: ['Next.js 16', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Shadcn UI', 'Framer Motion', 'Vercel AI SDK', 'Groq'],
-    liveUrl: 'https://task-nerve.vercel.app',
-    githubUrl: 'https://github.com/rgunasree/TaskNerve',
+    tech: ['Python', 'Transformers', 'PyTorch', 'NLP'],
+    liveUrl: '',
+    githubUrl: '',
     gradient: 'from-purple-500 to-cyan-500',
-    impactMetric: { value: 100, label: 'Governance Score', prefix: '' },
-    image: '/images/tasknerve_smurf.png'
+    impactMetric: { value: 92, label: 'Translation Quality' },
+    image: '/images/portfolio_preview.png'
   },
   {
-    title: 'Crowd Guardian',
-    tagline: 'Edge AI-Powered Smart Crowd Management System',
-    description: 'Production-grade safety platform designed for high-density public spaces that uses computer vision to detect surge patterns and calculate Stampede Risk Index (SRI).',
+    title: 'Multi AI Agent System',
+    tagline: 'LangGraph Multi-Agent Architecture',
+    description: 'Engineered a LangGraph multi-agent system using directed state graphs, parallel agent execution, inter-agent communication, tool usage, and validation-based control flow.',
     achievements: [
-      'Decentralized Edge-AI processing using TensorFlow.js in-browser',
-      'SRI Algorithm: Density-based momentum tracking for predictive safety',
-      'Sub-150ms incident propagation via WebSocket event bus',
-      'Interactive emergency protocols with mission-critical checklists',
-      'Zero-latency detection with 100% video data privacy',
+      'Directed state graphs for robust orchestration',
+      'Parallel agent execution with shared context',
+      'Validation-based control flow and tool routing',
     ],
-    tech: ['React 18', 'TypeScript', 'TensorFlow.js', 'Node.js', 'WebSocket', 'Tailwind CSS', 'Recharts'],
-    liveUrl: 'https://crowd-guardian-kappa.vercel.app',
-    githubUrl: 'https://github.com/rgunasree/crowd-guardian',
+    tech: ['LangGraph', 'LangChain', 'Python', 'LLMs'],
+    liveUrl: '',
+    githubUrl: '',
     gradient: 'from-orange-500 to-red-500',
-    impactMetric: { value: 150, label: 'ms Prop. Latency', prefix: '<' },
-    image: '/images/crowdguardian_smurf.png'
+    impactMetric: { value: 6, label: 'Agents Orchestrated' },
+    image: '/images/portfolio_preview.png'
   },
   {
-    title: 'FairAssess.ai',
-    tagline: 'AI-Powered Hiring Bias Detection Platform',
-    description: 'Enterprise-grade platform that analyzes job descriptions and candidate evaluations for bias, providing real-time fairness analytics and AI-powered rewriting suggestions.',
+    title: 'RAG Chatbot with Online Articles',
+    tagline: 'Real-Time Retrieval-Augmented QA',
+    description: 'Built a RAG chatbot that retrieves online content and generates concise, context-aware answers in real time.',
     achievements: [
-      '43% boost in candidate diversity through bias detection',
-      'Sub-500ms analysis with LLM-powered insights',
-      'Real-time fairness dashboard with actionable metrics',
-      'Automated bias rewriting with context preservation',
-      'Multi-dimensional bias scoring across gender, race, age',
+      'Live article retrieval and chunking',
+      'Context grounding for accurate responses',
+      'Low-latency user experience',
     ],
-    tech: ['Next.js', 'TypeScript', 'Python', 'OpenAI GPT', 'FastAPI', 'PostgreSQL', 'Tailwind CSS'],
-    liveUrl: 'https://fairassess-j0isbrlkp-gunasrees-projects.vercel.app',
-    githubUrl: 'https://github.com/rgunasree/FairAssess',
+    tech: ['Python', 'RAG', 'Embeddings', 'Vector Search'],
+    liveUrl: '',
+    githubUrl: '',
     gradient: 'from-blue-500 to-cyan-500',
-    impactMetric: { value: 43, label: 'Diversity Boost' },
-    image: '/images/fair_assess_smurf.png'
+    impactMetric: { value: 1.2, label: 's Response Time', prefix: '<' },
+    image: '/images/portfolio_preview.png'
   },
   {
-    title: 'WhatShouldIWatch.ai',
-    tagline: 'Mood-Based Entertainment Recommender',
-    description: 'Real-time AI recommendation engine that suggests movies and shows based on user mood, preferences, and viewing history with instant results.',
+    title: 'AI-Powered Expiry Tracker System',
+    tagline: 'OpenCV + OCR + YOLO Pipeline',
+    description: 'Built an AI-powered expiry tracker using OpenCV, OCR, and YOLO for real-time product detection and expiry extraction, integrated with a RAG-based pipeline and FastAPI microservices.',
     achievements: [
-      'Real-time AI recommendations with instant results',
-      'No signup required - frictionless user experience',
-      'Mobile-first responsive design for all devices',
-      'TMDB API integration with 1M+ titles',
-      'Personalized mood-to-content matching algorithm',
+      'Real-time detection and OCR extraction',
+      'RAG pipeline for intelligent recommendations',
+      'FastAPI microservices for scalable delivery',
     ],
-    tech: ['Next.js', 'React', 'TypeScript', 'OpenAI API', 'TMDB API', 'Vercel'],
-    liveUrl: 'https://whatshouldiwatch-ai.vercel.app',
-    githubUrl: 'https://github.com/rgunasree/whatshouldiwatch-ai',
-    gradient: 'from-cyan-500 to-teal-500',
-    impactMetric: { value: 500, label: 'ms Response Time', prefix: '<' },
-    image: '/images/what_should_i_watch_smurf.png'
-  },
-  {
-    title: 'AI-Powered Resume Matcher',
-    tagline: 'Intelligent Resume Ranking Engine',
-    description: 'Hybrid NLP system combining BM25 and FAISS for semantic resume-job matching, with recruiter dashboard for efficient candidate screening.',
-    achievements: [
-      'Hybrid search with BM25 + FAISS vector similarity',
-      'Automated skill extraction and matching',
-      'Batch resume upload with parallel processing',
-      'Real-time ranking dashboard for recruiters',
-      'Semantic filtering with 95%+ accuracy',
-    ],
-    tech: ['Python', 'FastAPI', 'FAISS', 'Transformers', 'React', 'PostgreSQL', 'Docker'],
-    githubUrl: 'https://github.com/rgunasree/resume-matcher',
+    tech: ['OpenCV', 'OCR', 'YOLO', 'FastAPI', 'Python'],
+    liveUrl: '',
+    githubUrl: '',
     gradient: 'from-teal-500 to-emerald-500',
-    impactMetric: { value: 95, label: 'Match Accuracy' },
-    image: '/images/resume_matcher_smurf.png'
+    impactMetric: { value: 98, label: 'Detection Accuracy' },
+    image: '/images/portfolio_preview.png'
   },
 ];
 
@@ -326,12 +301,12 @@ export default function Projects() {
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-              Featured Projects
+              Projects
             </span>
           </h2>
           <div className="h-1 w-20 bg-gradient-to-r from-blue-400 to-cyan-400 mx-auto rounded-full" />
           <p className="text-gray-400 mt-4 text-lg">
-            Swipe to explore my latest work
+            Swipe to explore project highlights
           </p>
         </motion.div>
 
@@ -364,27 +339,6 @@ export default function Projects() {
               <ProjectCard key={project.title} project={project} index={index} />
             ))}
 
-            {/* CTA Card as the last item */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              className="min-w-[300px] flex items-center justify-center snap-center"
-            >
-              <div className="text-center p-8 bg-white/5 rounded-3xl border border-white/10 hover:border-cyan-400/30 transition-colors">
-                <Github size={48} className="mx-auto mb-4 text-gray-400" />
-                <h3 className="text-xl font-bold text-white mb-2">View More</h3>
-                <p className="text-gray-400 mb-6">Check out more projects on GitHub</p>
-                <a
-                  href="https://github.com/rgunasree"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full text-white font-semibold hover:opacity-90 transition-opacity"
-                >
-                  Visit GitHub
-                </a>
-              </div>
-            </motion.div>
           </div>
         </div>
       </div>

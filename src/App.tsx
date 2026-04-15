@@ -10,6 +10,7 @@ const NeuralNetworkEasterEgg = lazy(() => import('./components/NeuralNetworkEast
 const About = lazy(() => import('./components/About'));
 const Projects = lazy(() => import('./components/Projects'));
 const Awards = lazy(() => import('./components/Awards'));
+const Certifications = lazy(() => import('./components/Certifications'));
 const Skills = lazy(() => import('./components/Skills'));
 const Contact = lazy(() => import('./components/Contact'));
 const Chatbot = lazy(() => import('./components/Chatbot'));
@@ -36,6 +37,7 @@ function App() {
         <About />
         <Projects />
         <Awards />
+        <Certifications />
         <Skills />
         <Contact />
         <Chatbot />

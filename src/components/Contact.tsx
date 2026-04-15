@@ -1,40 +1,40 @@
 import { motion } from 'framer-motion';
-import { Mail, Linkedin, Github, MapPin, Send, Instagram } from 'lucide-react';
+import { Mail, Linkedin, Github, MapPin, Send, Phone } from 'lucide-react';
 
 const contactMethods = [
   {
+    icon: Phone,
+    label: 'Phone',
+    value: '+91 9027951047',
+    href: 'tel:+919027951047',
+    color: 'from-blue-500 to-cyan-500',
+  },
+  {
     icon: Mail,
     label: 'Email',
-    value: 'gunasreeer@gmail.com',
-    href: 'mailto:gunasreeer@gmail.com',
-    color: 'from-blue-500 to-cyan-500',
+    value: 'yashchaudhary121910@gmail.com',
+    href: 'mailto:yashchaudhary121910@gmail.com',
+    color: 'from-cyan-500 to-teal-500',
   },
   {
     icon: Linkedin,
     label: 'LinkedIn',
-    value: 'linkedin.com/in/gunasree-r-55024224a',
-    href: 'https://www.linkedin.com/in/gunasree-r-55024224a/',
-    color: 'from-cyan-500 to-teal-500',
+    value: 'linkedin.com/in/yashchaudhary9',
+    href: 'https://www.linkedin.com/in/yashchaudhary9/',
+    color: 'from-teal-500 to-emerald-500',
   },
   {
     icon: Github,
     label: 'GitHub',
-    value: 'github.com/rgunasree',
-    href: 'https://github.com/rgunasree',
-    color: 'from-teal-500 to-emerald-500',
-  },
-  {
-    icon: Instagram,
-    label: 'Instagram',
-    value: '@gunasree__r',
-    href: 'https://www.instagram.com/gunasree__r/',
-    color: 'from-pink-500 to-rose-500',
+    value: 'github.com/yashchaudhary1',
+    href: 'https://github.com/yashchaudhary1',
+    color: 'from-emerald-500 to-green-500',
   },
   {
     icon: MapPin,
     label: 'Location',
-    value: 'Salem, Tamil Nadu, India',
-    color: 'from-emerald-500 to-green-500',
+    value: 'Noida, India',
+    color: 'from-green-500 to-lime-500',
   },
 ];
 
@@ -117,10 +117,10 @@ export default function Contact() {
             Ready to Build Something Amazing?
           </h3>
           <p className="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">
-            I'm actively seeking opportunities where I can apply my AI/ML expertise to solve real-world problems. Whether it's a full-time position, internship, or exciting project collaboration, I'd love to hear from you!
+            I'm actively seeking opportunities where I can apply my AI/ML expertise to solve real-world problems. Whether it's a full-time role, internship, or project collaboration, I'd love to connect.
           </p>
           <motion.a
-            href="mailto:gunasreeer@gmail.com"
+            href="mailto:yashchaudhary121910@gmail.com"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full text-white font-semibold shadow-lg shadow-blue-500/50 hover:shadow-blue-500/70 transition-shadow"
@@ -137,7 +137,7 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
           className="mt-12 text-center text-gray-500 text-sm"
         >
-          <p>© 2025 R. Gunasree. Crafted with passion and code.</p>
+          <p>© 2026 Yash Chaudhary. Crafted with passion and code.</p>
           <p className="mt-2">Hint: Try pressing Ctrl + Shift + N for a surprise! 🎨</p>
         </motion.div>
       </div>

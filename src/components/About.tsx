@@ -2,37 +2,26 @@ import { motion } from 'framer-motion';
 
 const EXPERIENCES = [
   {
-    title: 'AI Engineer',
-    company: 'Ausweg Info Control Pvt Ltd',
-    date: 'Jul 2025 - Jan 2026',
+    title: 'AI/ML Engineer Intern',
+    company: 'Genic Minds',
+    date: 'Feb 2026 - Present',
     bullets: [
-      'Built LLM chatbot for EMS, automating support workflows.',
-      'Engineered RAG pipelines boosting accuracy by 72%.',
-      'Integrated IoT telemetry reducing data lookup time by 60%.',
+      'Designed and developed production-ready GenAI apps using RAG pipelines, LLMs, and agentic AI frameworks.',
+      'Built and documented scalable APIs for AI services with efficient data retrieval and robust performance.',
+      'Delivered end-to-end AI solutions with production-grade engineering practices.',
     ],
     color: '#06b6d4',
   },
   {
-    title: 'Data Analyst',
-    company: 'Ausweg Info Control Pvt Ltd',
-    date: 'Aug 2024 - Dec 2024',
+    title: 'Data Science and Generative AI Intern',
+    company: 'Croma Campus',
+    date: 'Jul 2025 - Aug 2025',
     bullets: [
-      'Optimized MQTT IIoT pipelines (38% more stable).',
-      'Enhanced real-time production visibility by 32%.',
-      'Reduced data ingestion latency by 25%.',
+      'Developed and deployed AI/ML models using Python and SQL.',
+      'Applied machine learning, deep learning, and GenAI techniques on real datasets.',
+      'Delivered actionable insights demonstrating practical AI proficiency.',
     ],
     color: '#a855f7',
-  },
-  {
-    title: 'ML Intern',
-    company: 'Corizo Pvt Ltd',
-    date: 'Jun 2023',
-    bullets: [
-      'Designed RNN/LSTM models for stock prediction (+24% acc).',
-      'Reduced model training time by 33% via pipeline optimization.',
-      'Built wine-quality prediction models.',
-    ],
-    color: '#4ade80',
   },
 ];
 
@@ -48,7 +37,7 @@ export default function Experience() {
           style={{ fontFamily: 'Inter, sans-serif' }}
         >
           <span className="w-2 md:w-3 h-10 md:h-12 bg-cyan-500 block rounded-r-lg" />
-          CAREER IMPACT
+          WORK EXPERIENCE
         </motion.h2>
 
         <div className="relative border-l-2 border-slate-800 ml-4 md:ml-8">

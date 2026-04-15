@@ -1,8 +1,8 @@
-# GUNASREE.AI | AI Engineering Portfolio
+AI Engineering Portfolio
 
 A high-performance, immersive portfolio showcasing production-grade AI/ML solutions, architected with **React 18**, **TypeScript**, and **Three.js**. Optimized for **Vercel Speed Insights** and precision-engineered for 2026 security standards.
 
-![Portfolio Preview](https://github.com/rgunasree/gunasree-portfolio/raw/main/public/images/portfolio_preview.png)
+
 
 ## 🚀 Key Highlights
 
@@ -24,21 +24,7 @@ A high-performance, immersive portfolio showcasing production-grade AI/ML soluti
 | **Deployment** | Vercel (Speed Insights + Analytics) |
 | **Backend/AI** | Supabase, TensorFlow.js (Edge-AI), Groq LPU |
 
-## 📦 Project Portfolio
-
-### 1. TaskNerve (Governance-First Orchestration)
-Intelligent platform for GCCs that solves the "Governance Paradox"—oversight without micromanagement. 
-- **Tech**: Next.js 16, Supabase RLS, Al-Predictive SLA detection.
-- [GitHub](https://github.com/rgunasree/TaskNerve) | [Live Demo](https://task-nerve.vercel.app)
-
-### 2. Crowd Guardian (Smart Crowd AI)
-Edge AI-Powered Real-Time Stampede Prevention using Computer Vision.
-- **Tech**: TensorFlow.js, WebSocket Bus, SRI Algorithm.
-- [GitHub](https://github.com/rgunasree/crowd-guardian) | [Live Demo](https://crowd-guardian-kappa.vercel.app)
-
-### 3. FairAssess.ai (Bias Detection)
-Transformer-based bias detection for enterprise hiring. 
-- **Impact**: 52% boost in candidate diversity.
+#
 
 ## ⚙️ Installation & Development
 
@@ -59,5 +45,3 @@ Transformer-based bias detection for enterprise hiring.
    npm run build
    ```
 
-## 📄 License
-MIT © 2026 R. Gunasree. Crafted with passion for AI innovation.

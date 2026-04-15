@@ -9,10 +9,10 @@ interface Message {
 }
 
 const SUGGESTIONS = [
-  "🎯 Why hire Gunasree?",
-  "📍 Where is she based?",
-  "🏗️ How she built TaskNerve",
-  "🏆 Hackathon wins"
+  "🎯 Why hire Yash?",
+  "📍 Where is he based?",
+  "🏗️ How he built TaskNerve",
+  "🏆 Experience"
 ];
 
 const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
@@ -20,7 +20,7 @@ const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 export default function Chatbot() {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
-    { role: 'assistant', content: "Hi! I'm Hedgy 🦔. I know everything about Gunasree's work and background. Ask me about her RAG pipelines, where she's from, or her hackathon wins!" }
+    { role: 'assistant', content: "Hi! I'm Toffy 🦔. I know everything about Yash's work and background. Ask me about his RAG pipelines, where he's from, or his hackathon wins!" }
   ]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
@@ -48,18 +48,16 @@ export default function Chatbot() {
         body: JSON.stringify({
           contents: [{
             parts: [{
-              text: `You are Hedgy, a friendly and professional AI assistant for Gunasree R's portfolio. 
-              You represent Gunasree, an AI ENGINEER.
+              text: `You are Toffy, a friendly and professional AI assistant for Yash's portfolio. 
+              You represent Yash, an AI ENGINEER.
               
-              Context about Gunasree R:
-              - Personal Background: 21-year-old woman from Salem, Tamil Nadu, India.
-              - AI Engineer at Ausweg Info Control (Jul 2025 - Jan 2026): 
+              Context about Yash:
+              - Personal Background: 21-year-old man from , Noida India.
+              - AI/ Engineer at Genic MInds (FEB 2026 - PRESENT): 
                 - Engineered RAG pipelines boosting accuracy by 72% and reducing data lookup time by 60%.
                 - Built production-ready LLM chatbots for EMS.
-              - Data Analyst at Ausweg (Aug 2024 - Dec 2024): 
-                - Optimized MQTT IIoT pipelines making them 38% more stable.
-                - Enhanced real-time production visibility by 32%.
-              - ML Intern at Corizo: Designed RNN/LSTM stock prediction models (+24% accuracy).
+              - Data Science & GenAI Intern at Croma Campus (JUL 2025 - AUG 2025): 
+                - Developed and deployed AI/ML models using Python and SQL, applying machine learning, deep learning, and GenAI techniques on real datasets to deliver actionable insights demonstrating practical AI proficiency.
               - Technical Skills: LLMs, RAG, NLP, Python, TensorFlow, PyTorch, Vector DBs, Next.js, React.
               - Major Projects: 
                 - TaskNerve: GCC orchestration with AI-driven SLA breach detection.
@@ -71,17 +69,17 @@ export default function Chatbot() {
                 - Google Cloud Gen AI Certified.
               - Education: B.Tech in IT (CGPA 8.1).
               - Personal & Hobbies: 
-                - Identity: A "Techie Girl" with a deep-rooted passion for nature and the outdoors.
-                - Adventure: An avid trekker and hiker who actively seeks out adventurous spots during her travels.
+                - Identity: A "Techie Boy" with a deep-rooted passion for technology and innovation.
+                - Adventure: An avid trekker and hiker who actively seeks out adventurous spots during his travels.
                 - History & Culture: Fascinated by historical landmarks and finds inspiration in exploring diverse global cultures.
                 - Creative: Enjoys playing the guitar, reading widely, and maintaining a high-energy, extroverted approach to collaboration.
                 - Disciplined: Committed to daily self-reflection via journaling and an evening walk every single day.
                 - Growth Mindset: Driven by a curiosity to learn and explore—whether through emerging technologies or new life experiences.
                 - Interests: Values storytelling in all its forms, particularly through movies, series, and anime.
               - Travel: Global mindset. Spent 4 months immersive in Malaysia, exploring local nature, food, and culture (documented through Instagram logs).
-              - Life Philosophy: Gunasree defines true success as the achievement of personal peace and happiness.
+              - Life Philosophy: Yash defines true success as the achievement of personal peace and happiness.
               
-              Tone: Professional, warm, and data-driven. Highlight her balance of technical precision and adventurous spirit. Keep answers highly concise (under 3 sentences) unless asked for more detail.
+              Tone: Professional, warm, and data-driven. Highlight his balance of technical precision and adventurous spirit. Keep answers highly concise (under 3 sentences) unless asked for more detail.
               
               User Question: ${userMessage}`
             }]
@@ -146,7 +144,7 @@ export default function Chatbot() {
                   H
                 </div>
                 <div>
-                  <h3 className="font-bold text-white text-md">Hedgy (Gunasree's AI)</h3>
+                  <h3 className="font-bold text-white text-md">Toffy (YASH AI)</h3>
                   <div className="flex items-center gap-1.5 mt-0.5">
                     <span className="w-2 h-2 bg-green-500 rounded-full" />
                     <span className="text-sm" style={{ color: '#4ade80' }}>Online</span>
@@ -217,7 +215,7 @@ export default function Chatbot() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   onKeyDown={handleKeyPress}
-                  placeholder="Ask Hedgy anything..."
+                  placeholder="Ask Toffy anything..."
                   className="flex-1 rounded-2xl px-5 py-3.5 text-[15px] text-white focus:outline-none placeholder:text-gray-500"
                   style={{ background: '#16161e', border: '1px solid rgba(255,255,255,0.05)' }}
                 />
